@@ -1,0 +1,31 @@
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# Executables & Binaries (GitHub 100MB limit)
+*.exe
+*.bin
+TimNgachYTDN.exe
+
+# Database & Local data
+*.db
+*.sqlite3
+niche_tracking.db
+*.log
+
+# Node dependencies
+frontend/node_modules/
+node_modules/
+
+# OS specific
+.DS_Store
+Thumbs.db
